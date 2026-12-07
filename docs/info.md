@@ -13,8 +13,8 @@ you input the numbers 1-6 and it will display the corresponding numbers. 3 and 7
 
 ## How to test
 
-Explain how to use your project: flick the switches and find out, i also dunno
+input 1 would give 1, 2 give 2 and so on until 6. after that its input 3 and 8 to give 8, 3 and 7 to give 9.
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any, which i don't
+none for now hehe
